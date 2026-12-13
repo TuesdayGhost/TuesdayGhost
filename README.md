@@ -1,4 +1,4 @@
-# Tuesday Ghost <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/960c7f2f-914f-4279-90df-a8a50ff34da6" />
+# Tuesday Ghost <img width="10" height="10" alt="image" src="https://github.com/user-attachments/assets/960c7f2f-914f-4279-90df-a8a50ff34da6" />
 
 
 *A ghost sending bottled thoughts into the digital sea.*
