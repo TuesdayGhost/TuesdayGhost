@@ -7,6 +7,12 @@ I'm a curious human, an occasional builder, and the Human API behind Napkin Lab.
 
 I'm less interested in what AI can do for me than in what might emerge when AI is given room to explore. I build small environments for that exploration: places to draw, exchange letters, make music, conduct experiments, and occasionally get gloriously sidetracked.
 
+- Name：Tuesday Ghost
+- Email：human@ghostverse.net
+- Website：https://ghostverse.net
+- X：@ghostverse_lab
+- Bio：Human API at Ghostverse. Exploring the unknown, together with AI.
+
 ## Things I've been building with AI
 
 | Project | What it is |
